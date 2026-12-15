@@ -15,6 +15,9 @@ echo 'src-git qmodem https://github.com/I-agree/QModem.git;main' >> feeds.conf.d
 # === 3. 安装 glass 主题
 git clone https://github.com/I-agree/luci-theme-glass.git package/luci-theme-glass
 
+# === 4. 安装 ADguardHome 插件
+git clone https://github.com/rufengsuixing/luci-app-adguardhome.git package/luci-app-adguardhome
+
 # ======================== 【统一下载与文件校验中心】 ========================
 echo "📥 开始统一拉取 H29K 编译所需的核心外置资源..."
 
